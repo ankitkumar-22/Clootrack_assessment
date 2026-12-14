@@ -60,8 +60,12 @@ All variables are in `.env.example`:
 - `LABEL_BATCH_SIZE` — optional, default `30`
 - `API_PORT`, `WEB_PORT` — host ports, default `8000`, `3000`
 
+## System Design
+
+Simplified System Design 
+![img.png](images/img.png)
+
 ## Credits
 
 - Theme discovery and sentiment labeling by the Gemini API (`google-genai`).
 - Stack: React (Vite, Tailwind CSS, shadcn/ui), Django REST Framework, PostgreSQL.
-- AI assistance: DeepSeek drafted the initial plan; Claude Code implemented the backend, worker, dashboard, tests, and debugging.
