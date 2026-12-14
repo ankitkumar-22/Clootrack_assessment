@@ -1,0 +1,74 @@
+# ---------------------------------------------------------------------------
+# Secrets / local environment (never commit these)
+# ---------------------------------------------------------------------------
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.sqlite3
+db.sqlite3
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+staticfiles/
+
+# ---------------------------------------------------------------------------
+# Node / frontend build output
+# ---------------------------------------------------------------------------
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Root package.json/lock exist only for the local shadcn CLI, not the app.
+# (frontend/package.json and frontend/package-lock.json ARE committed.)
+/package.json
+/package-lock.json
+
+# ---------------------------------------------------------------------------
+# Generated / local data artifacts
+# ---------------------------------------------------------------------------
+my_labels.csv
+data/labels_result.csv
+data/.~lock.*#
+.~lock.*#
+*.log
+*.pid
+
+# ---------------------------------------------------------------------------
+# OS / editor / tooling files
+# ---------------------------------------------------------------------------
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.mcp.json
+.claude/
+.codex/
+
+# ---------------------------------------------------------------------------
+# Design references (Google Stitch exports) - kept locally only
+# ---------------------------------------------------------------------------
+frontend/dash/
+frontend/starup/
+frontend/processing/
+frontend/dashboard/
+frontend/front page/
+frontend/*.zip
